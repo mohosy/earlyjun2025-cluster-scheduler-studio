@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cluster Scheduler Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Cluster Scheduler Studio</h1>
+      <p>Compare FCFS, SJF, and Priority schedulers on shared compute jobs.</p>
+    </header>
+
+    <section class="layout">
+      <div class="panel job-panel">
+        <h2>Workload</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Job</th>
+              <th>Arrival</th>
+              <th>Duration</th>
+              <th>Priority</th>
+            </tr>
+          </thead>
+          <tbody id="jobBody"></tbody>
+        </table>
+
+        <div class="actions">
+          <button id="randomBtn">Random Jobs</button>
+          <button id="simulateBtn">Simulate</button>
+          <button id="resetBtn" class="ghost">Reset</button>
+        </div>
+      </div>
+
+      <aside class="panel metrics-panel">
+        <h2>Metrics</h2>
+        <div id="metricsList" class="metrics-list"></div>
+      </aside>
+    </section>
+
+    <section class="panel chart-panel">
+      <h2>Timeline (Gantt View)</h2>
+      <canvas id="timelineCanvas" width="1180" height="420"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

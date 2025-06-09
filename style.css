@@ -1,0 +1,153 @@
+:root {
+  --bg: #111306;
+  --bg2: #1e240e;
+  --card: rgba(30, 38, 16, 0.9);
+  --line: rgba(170, 197, 91, 0.34);
+  --text: #f2f7df;
+  --muted: #b8c9a0;
+  --accent: #a9d94d;
+  --accent2: #f2c14e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Tahoma", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 13% 8%, rgba(169, 217, 77, 0.22), transparent 35%),
+    radial-gradient(circle at 85% 6%, rgba(242, 193, 78, 0.17), transparent 33%),
+    linear-gradient(145deg, #0a0c03, #171c0b 44%, #0e1105);
+}
+
+.shell {
+  width: min(1240px, 95vw);
+  margin: 2rem auto;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin-top: 0.4rem;
+  color: var(--muted);
+}
+
+.layout {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: 2.1fr 1fr;
+  gap: 1rem;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+}
+
+.job-panel,
+.metrics-panel,
+.chart-panel {
+  padding: 1rem;
+}
+
+h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.04rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  border-bottom: 1px solid rgba(170, 197, 91, 0.26);
+  padding: 0.44rem;
+}
+
+th {
+  text-align: left;
+  color: #d6e3bf;
+}
+
+td input {
+  width: 100%;
+  border-radius: 0.43rem;
+  border: 1px solid rgba(170, 197, 91, 0.35);
+  background: rgba(15, 20, 7, 0.77);
+  color: var(--text);
+  padding: 0.34rem 0.4rem;
+}
+
+.actions {
+  margin-top: 0.7rem;
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+button {
+  border: 1px solid var(--line);
+  border-radius: 0.62rem;
+  background: linear-gradient(150deg, #33411a, #293415);
+  color: var(--text);
+  padding: 0.56rem 0.84rem;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent2);
+}
+
+.metrics-list {
+  display: grid;
+  gap: 0.62rem;
+}
+
+.metric-card {
+  border: 1px solid rgba(170, 197, 91, 0.28);
+  border-radius: 0.62rem;
+  background: rgba(20, 27, 10, 0.72);
+  padding: 0.52rem 0.6rem;
+}
+
+.metric-card strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #f4fbdf;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: #ceddb9;
+  font-family: "Consolas", "Monaco", monospace;
+}
+
+.chart-panel {
+  margin-top: 1rem;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(170, 197, 91, 0.3);
+  border-radius: 0.7rem;
+  background: rgba(10, 14, 4, 0.7);
+}
+
+@media (max-width: 1020px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
